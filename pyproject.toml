@@ -1,0 +1,18 @@
+[project]
+name = "goit-py-web-hw-13"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "k2qw",email = "mironbogdan2008@gmail.com"}
+]
+requires-python = "^3.14"
+dependencies = [
+    "django (>=6.0.6,<7.0.0)",
+    "pymongo (>=4.17.0,<5.0.0)",
+    "psycopg2-binary (>=2.9.12,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

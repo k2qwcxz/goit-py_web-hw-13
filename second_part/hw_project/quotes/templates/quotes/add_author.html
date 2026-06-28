@@ -1,0 +1,28 @@
+{% extends 'quotes/base.html' %}
+{% block content %}
+<div class="row mt-4">
+    <div class="col-md-6 offset-md-3">
+        <h2>Add Author</h2>
+        <form method="post">
+            {% csrf_token %}
+            <div class="mb-3">
+                <label>Full Name</label>
+                <input type="text" name="fullname" class="form-control" required>
+            </div>
+            <div class="mb-3">
+                <label>Born Date</label>
+                <input type="text" name="born_date" class="form-control">
+            </div>
+            <div class="mb-3">
+                <label>Born Location</label>
+                <input type="text" name="born_location" class="form-control">
+            </div>
+            <div class="mb-3">
+                <label>Description</label>
+                <textarea name="description" class="form-control" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn-success">Add Author</button>
+        </form>
+    </div>
+</div>
+{% endblock %}

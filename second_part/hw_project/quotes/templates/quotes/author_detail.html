@@ -1,0 +1,10 @@
+{% extends 'quotes/base.html' %}
+{% block content %}
+<div class="row mt-4">
+    <div class="col-md-8">
+        <h2>{{ author.fullname }}</h2>
+        <p><strong>Born:</strong> {{ author.born_date }}, {{ author.born_location }}</p>
+        <p>{{ author.description }}</p>
+    </div>
+</div>
+{% endblock %}

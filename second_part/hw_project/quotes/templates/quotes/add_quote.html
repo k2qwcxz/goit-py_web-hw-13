@@ -1,0 +1,28 @@
+{% extends 'quotes/base.html' %}
+{% block content %}
+<div class="row mt-4">
+    <div class="col-md-6 offset-md-3">
+        <h2>Add Quote</h2>
+        <form method="post">
+            {% csrf_token %}
+            <div class="mb-3">
+                <label>Quote</label>
+                <textarea name="quote" class="form-control" rows="4" required></textarea>
+            </div>
+            <div class="mb-3">
+                <label>Author</label>
+                <select name="author" class="form-control">
+                    {% for author in authors %}
+                    <option value="{{ author.id }}">{{ author.fullname }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="mb-3">
+                <label>Tags (через запятую)</label>
+                <input type="text" name="tags" class="form-control">
+            </div>
+            <button type="submit" class="btn btn-success">Add Quote</button>
+        </form>
+    </div>
+</div>
+{% endblock %}
